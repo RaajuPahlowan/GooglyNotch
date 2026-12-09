@@ -38,18 +38,10 @@ Widgets show mood snapshots, not continuous cursor tracking.
 - Apple development team and matching App Group provisioning for app/widget synchronization.
 - No external libraries, API keys, internet service or AI model required.
 
-## Install without Xcode (prebuilt distribution)
-
-If you already have a built `GooglyNotch.app` or `GooglyNotch.dmg`, no Xcode is required on the destination Mac.
-
-1. Open the DMG (or extract the app from its ZIP).
-2. Drag `GooglyNotch.app` into Applications.
-3. Launch GooglyNotch from Applications. Look for its eyes icon in the menu bar rather than the Dock.
-4. Right-click the desktop, choose **Edit Widgets**, and add GooglyNotch if desired.
-
-Only install builds from a trusted source. Public releases should be Developer ID signed and notarized. This source project does not include a verified prebuilt binary.
 
 ## Build a standalone app and DMG using Terminal
+
+###First of all delete the existing `dist` & `build` folder if it exists
 
 You only need to build it **once on your Mac**. You can do this entirely through Terminal without opening Xcode. Xcode and the macOS SDK must be installed on the build Mac, and signing and App Groups must be configured as described below. The destination Mac does not need Xcode.
 
