@@ -41,7 +41,7 @@ Widgets show mood snapshots, not continuous cursor tracking.
 
 ## Build a standalone app and DMG using Terminal
 
-###First of all delete the existing `dist` & `build` folder if it exists
+### First of all delete the existing `dist` & `build` folder if it exists
 
 You only need to build it **once on your Mac**. You can do this entirely through Terminal without opening Xcode. Xcode and the macOS SDK must be installed on the build Mac, and signing and App Groups must be configured as described below. The destination Mac does not need Xcode.
 
