@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget-primary.dia",
+    "emit-module-dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget-primary-emit-module.dia",
+    "pch" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget-primary.swiftdeps"
+  },
+  "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift" : {
+    "const-values" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.swiftconstvalues",
+    "dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.d",
+    "diagnostics" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.dia",
+    "index-unit-output-path" : "/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.o",
+    "llvm-bc" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.bc",
+    "object" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.o",
+    "swift-dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared.swiftdeps",
+    "swiftmodule" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Shared~partial.swiftmodule"
+  },
+  "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Views/Eyes.swift" : {
+    "const-values" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.swiftconstvalues",
+    "dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.d",
+    "diagnostics" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.dia",
+    "index-unit-output-path" : "/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.o",
+    "llvm-bc" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.bc",
+    "object" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.o",
+    "swift-dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes.swiftdeps",
+    "swiftmodule" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/Eyes~partial.swiftmodule"
+  },
+  "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Widget/GooglyNotchWidget.swift" : {
+    "const-values" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.swiftconstvalues",
+    "dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.d",
+    "diagnostics" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.dia",
+    "index-unit-output-path" : "/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.o",
+    "llvm-bc" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.bc",
+    "object" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.o",
+    "swift-dependencies" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget.swiftdeps",
+    "swiftmodule" : "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/build/Build/Intermediates.noindex/GooglyNotch.build/Release/GooglyNotchWidget.build/Objects-normal/x86_64/GooglyNotchWidget~partial.swiftmodule"
+  }
+}

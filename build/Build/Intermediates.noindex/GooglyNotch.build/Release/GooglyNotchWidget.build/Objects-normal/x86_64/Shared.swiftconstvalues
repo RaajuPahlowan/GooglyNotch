@@ -1,0 +1,410 @@
+[
+  {
+    "typeName": "GooglyNotchWidget.EyeStyle",
+    "mangledTypeName": "17GooglyNotchWidget8EyeStyleO",
+    "kind": "enum",
+    "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+    "line": 10,
+    "conformances": [
+      "Swift.Equatable",
+      "Swift.Hashable",
+      "Swift.RawRepresentable",
+      "Swift.CaseIterable",
+      "Swift.Decodable",
+      "Swift.Encodable",
+      "AppIntents.AppEnum",
+      "AppIntents.AppValue",
+      "AppIntents.StaticDisplayRepresentable",
+      "AppIntents.PersistentlyIdentifiable",
+      "AppIntents.TypeDisplayRepresentable",
+      "AppIntents._IntentValue",
+      "Swift.Sendable",
+      "AppIntents.CaseDisplayRepresentable",
+      "Swift.SendableMetatype",
+      "Foundation.CustomLocalizedStringResourceConvertible",
+      "Swift.BitwiseCopyable"
+    ],
+    "allConformances": [
+      {
+        "protocolName": "Swift.Equatable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.Hashable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.RawRepresentable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.CaseIterable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.Decodable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.Encodable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.AppEnum",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.AppValue",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.StaticDisplayRepresentable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.PersistentlyIdentifiable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.TypeDisplayRepresentable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents._IntentValue",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.Sendable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.CaseDisplayRepresentable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.SendableMetatype",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Foundation.CustomLocalizedStringResourceConvertible",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.BitwiseCopyable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      }
+    ],
+    "associatedTypeAliases": [
+      {
+        "typeAliasName": "RawValue",
+        "substitutedTypeName": "Swift.String",
+        "substitutedMangledTypeName": "SS"
+      },
+      {
+        "typeAliasName": "AllCases",
+        "substitutedTypeName": "Swift.Array<GooglyNotchWidget.EyeStyle>",
+        "substitutedMangledTypeName": "Say17GooglyNotchWidget8EyeStyleOG"
+      },
+      {
+        "typeAliasName": "ValueType",
+        "substitutedTypeName": "GooglyNotchWidget.EyeStyle",
+        "substitutedMangledTypeName": "17GooglyNotchWidget8EyeStyleO"
+      },
+      {
+        "typeAliasName": "UnwrappedType",
+        "substitutedTypeName": "GooglyNotchWidget.EyeStyle",
+        "substitutedMangledTypeName": "17GooglyNotchWidget8EyeStyleO"
+      },
+      {
+        "typeAliasName": "Specification",
+        "substitutedTypeName": "some AppIntents.ResolverSpecification",
+        "substitutedMangledTypeName": "10AppIntents0A4EnumPAAE28defaultResolverSpecificationQrvpZQOy17GooglyNotchWidget8EyeStyleO_Qo_",
+        "opaqueTypeProtocolRequirements": [
+          "AppIntents.ResolverSpecification"
+        ],
+        "opaqueTypeSameTypeRequirements": []
+      }
+    ],
+    "properties": [
+      {
+        "label": "typeDisplayRepresentation",
+        "type": "AppIntents.TypeDisplayRepresentation",
+        "mangledTypeName": "n/a - deprecated",
+        "isStatic": "true",
+        "isComputed": "false",
+        "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+        "line": 12,
+        "valueKind": "RawLiteral",
+        "value": "Eye Style"
+      },
+      {
+        "label": "caseDisplayRepresentations",
+        "type": "Swift.Dictionary<GooglyNotchWidget.EyeStyle, AppIntents.DisplayRepresentation>",
+        "mangledTypeName": "n/a - deprecated",
+        "isStatic": "true",
+        "isComputed": "false",
+        "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+        "line": 13,
+        "valueKind": "Dictionary",
+        "value": [
+          {
+            "key": {
+              "valueKind": "Enum",
+              "value": {
+                "name": "classic"
+              }
+            },
+            "value": {
+              "valueKind": "RawLiteral",
+              "value": "Classic Googly"
+            }
+          },
+          {
+            "key": {
+              "valueKind": "Enum",
+              "value": {
+                "name": "cartoon"
+              }
+            },
+            "value": {
+              "valueKind": "RawLiteral",
+              "value": "Expressive Cartoon"
+            }
+          },
+          {
+            "key": {
+              "valueKind": "Enum",
+              "value": {
+                "name": "chill"
+              }
+            },
+            "value": {
+              "valueKind": "RawLiteral",
+              "value": "Sleepy / Chill"
+            }
+          },
+          {
+            "key": {
+              "valueKind": "Enum",
+              "value": {
+                "name": "mono"
+              }
+            },
+            "value": {
+              "valueKind": "RawLiteral",
+              "value": "Terminal / Mono"
+            }
+          }
+        ]
+      },
+      {
+        "label": "allCases",
+        "type": "Swift.Array<GooglyNotchWidget.EyeStyle>",
+        "mangledTypeName": "n/a - deprecated",
+        "isStatic": "true",
+        "isComputed": "true",
+        "valueKind": "Array",
+        "value": [
+          {
+            "valueKind": "Enum",
+            "value": {
+              "name": "classic"
+            }
+          },
+          {
+            "valueKind": "Enum",
+            "value": {
+              "name": "cartoon"
+            }
+          },
+          {
+            "valueKind": "Enum",
+            "value": {
+              "name": "chill"
+            }
+          },
+          {
+            "valueKind": "Enum",
+            "value": {
+              "name": "mono"
+            }
+          }
+        ]
+      },
+      {
+        "label": "rawValue",
+        "type": "Swift.String",
+        "mangledTypeName": "n/a - deprecated",
+        "isStatic": "false",
+        "isComputed": "true",
+        "valueKind": "Runtime"
+      }
+    ],
+    "cases": [
+      {
+        "name": "classic",
+        "rawValue": "classic"
+      },
+      {
+        "name": "cartoon",
+        "rawValue": "cartoon"
+      },
+      {
+        "name": "chill",
+        "rawValue": "chill"
+      },
+      {
+        "name": "mono",
+        "rawValue": "mono"
+      }
+    ]
+  },
+  {
+    "typeName": "GooglyNotchWidget.BoopIntent",
+    "mangledTypeName": "17GooglyNotchWidget10BoopIntentV",
+    "kind": "struct",
+    "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+    "line": 29,
+    "conformances": [
+      "AppIntents.AppIntent",
+      "AppIntents.PersistentlyIdentifiable",
+      "AppIntents._SupportsAppDependencies",
+      "Swift.Sendable",
+      "Swift.SendableMetatype",
+      "Swift.BitwiseCopyable"
+    ],
+    "allConformances": [
+      {
+        "protocolName": "AppIntents.AppIntent",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.PersistentlyIdentifiable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents._SupportsAppDependencies",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.Sendable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.SendableMetatype",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.BitwiseCopyable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      }
+    ],
+    "associatedTypeAliases": [
+      {
+        "typeAliasName": "PerformResult",
+        "substitutedTypeName": "some AppIntents.IntentResult",
+        "substitutedMangledTypeName": "17GooglyNotchWidget10BoopIntentV7performQryYaKFQOy_Qo_",
+        "opaqueTypeProtocolRequirements": [
+          "AppIntents.IntentResult"
+        ],
+        "opaqueTypeSameTypeRequirements": []
+      },
+      {
+        "typeAliasName": "SummaryContent",
+        "substitutedTypeName": "some AppIntents.ParameterSummary",
+        "substitutedMangledTypeName": "10AppIntents0A6IntentPAAE16parameterSummaryQrvpZQOy17GooglyNotchWidget04BoopC0V_Qo_",
+        "opaqueTypeProtocolRequirements": [
+          "AppIntents.ParameterSummary"
+        ],
+        "opaqueTypeSameTypeRequirements": []
+      }
+    ],
+    "properties": [
+      {
+        "label": "title",
+        "type": "Foundation.LocalizedStringResource",
+        "mangledTypeName": "n/a - deprecated",
+        "isStatic": "true",
+        "isComputed": "false",
+        "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+        "line": 30,
+        "valueKind": "RawLiteral",
+        "value": "Boop Eyes"
+      }
+    ]
+  },
+  {
+    "typeName": "GooglyNotchWidget.ToggleNotchIntent",
+    "mangledTypeName": "17GooglyNotchWidget06ToggleB6IntentV",
+    "kind": "struct",
+    "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+    "line": 33,
+    "conformances": [
+      "AppIntents.AppIntent",
+      "AppIntents.PersistentlyIdentifiable",
+      "AppIntents._SupportsAppDependencies",
+      "Swift.Sendable",
+      "Swift.SendableMetatype",
+      "Swift.BitwiseCopyable"
+    ],
+    "allConformances": [
+      {
+        "protocolName": "AppIntents.AppIntent",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents.PersistentlyIdentifiable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "AppIntents._SupportsAppDependencies",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.Sendable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.SendableMetatype",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      },
+      {
+        "protocolName": "Swift.BitwiseCopyable",
+        "conformanceDefiningModule": "GooglyNotchWidget"
+      }
+    ],
+    "associatedTypeAliases": [
+      {
+        "typeAliasName": "PerformResult",
+        "substitutedTypeName": "some AppIntents.IntentResult",
+        "substitutedMangledTypeName": "17GooglyNotchWidget06ToggleB6IntentV7performQryYaKFQOy_Qo_",
+        "opaqueTypeProtocolRequirements": [
+          "AppIntents.IntentResult"
+        ],
+        "opaqueTypeSameTypeRequirements": []
+      },
+      {
+        "typeAliasName": "SummaryContent",
+        "substitutedTypeName": "some AppIntents.ParameterSummary",
+        "substitutedMangledTypeName": "10AppIntents0A6IntentPAAE16parameterSummaryQrvpZQOy17GooglyNotchWidget06TogglegC0V_Qo_",
+        "opaqueTypeProtocolRequirements": [
+          "AppIntents.ParameterSummary"
+        ],
+        "opaqueTypeSameTypeRequirements": []
+      }
+    ],
+    "properties": [
+      {
+        "label": "title",
+        "type": "Foundation.LocalizedStringResource",
+        "mangledTypeName": "n/a - deprecated",
+        "isStatic": "true",
+        "isComputed": "false",
+        "file": "/Users/bdjobsmacmini2/Desktop/iOS Projects/GooglyNotch/Models/Shared.swift",
+        "line": 34,
+        "valueKind": "RawLiteral",
+        "value": "Toggle Fake Notch"
+      }
+    ]
+  }
+]

@@ -51,7 +51,54 @@ Only install builds from a trusted source. Public releases should be Developer I
 
 ## Build a standalone app and DMG using Terminal
 
-Build once on a Mac with Xcode installed; the recipient does not need Xcode. Configure signing and App Groups as described below before building. The graphical Xcode editor need not be open during the build.
+You only need to build it **once on your Mac**. You can do this entirely through Terminal without opening Xcode. Xcode and the macOS SDK must be installed on the build Mac, and signing and App Groups must be configured as described below. The destination Mac does not need Xcode.
+
+### Generate the distribution files
+
+Extract the project, open Terminal in the project directory, and run:
+
+```bash
+mkdir -p dist
+
+xcodebuild \
+  -project GooglyNotch.xcodeproj \
+  -scheme GooglyNotch \
+  -configuration Release \
+  -destination 'generic/platform=macOS' \
+  -derivedDataPath build \
+  build
+```
+
+After a successful build, run:
+
+```bash
+cp -R build/Build/Products/Release/GooglyNotch.app dist/
+
+hdiutil create \
+  -volname "GooglyNotch" \
+  -srcfolder dist/GooglyNotch.app \
+  -ov \
+  -format UDZO \
+  dist/GooglyNotch.dmg
+```
+
+For repeat builds, remove or move the previous `dist/GooglyNotch.app` before copying to avoid stale bundle contents.
+
+### Run the standalone app
+
+```bash
+open dist/GooglyNotch.app
+```
+
+Expected output:
+
+```text
+dist/
+├── GooglyNotch.app
+└── GooglyNotch.dmg
+```
+
+### Optional: Build checks and drag-to-Applications DMG
 
 ```bash
 cd /path/to/GooglyNotch
@@ -63,19 +110,6 @@ If the command line tools are pointing at the wrong developer directory, select 
 
 ```bash
 sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
-```
-
-Build the Release configuration:
-
-```bash
-mkdir -p dist
-xcodebuild \
-  -project GooglyNotch.xcodeproj \
-  -scheme GooglyNotch \
-  -configuration Release \
-  -destination 'generic/platform=macOS' \
-  -derivedDataPath build \
-  build
 ```
 
 After a successful build, copy the complete application bundle, including its widget extension, and create a compressed DMG with an Applications shortcut:
@@ -92,18 +126,9 @@ hdiutil create -volname GooglyNotch \
 rm -rf dist/dmg-staging
 ```
 
-Expected output:
-
-```text
-dist/
-├── GooglyNotch.app
-└── GooglyNotch.dmg
-```
-
 Run and inspect the built app:
 
 ```bash
-open dist/GooglyNotch.app
 codesign --verify --deep --strict --verbose=2 dist/GooglyNotch.app
 ls dist/GooglyNotch.app/Contents/PlugIns
 ```

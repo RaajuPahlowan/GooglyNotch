@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'GooglyNotch' in project 'GooglyNotch'
+➜ Explicit dependency on target 'GooglyNotchWidget' in project 'GooglyNotch'
+Target 'GooglyNotchWidget' in project 'GooglyNotch' (no dependencies)
