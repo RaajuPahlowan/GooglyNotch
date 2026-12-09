@@ -159,7 +159,3 @@ Swift 6, SwiftUI, AppKit, Observation, CoreGraphics, WidgetKit, AppIntents, Foun
 ## Privacy
 
 Cursor coordinates and keyboard inactivity duration are used locally for animation. The app does not record typed characters or require a backend. Preferences and Boop counts are stored locally using shared UserDefaults.
-
-## License
-
-No license has been specified yet. Add a LICENSE file before publishing if you wish to grant reuse or redistribution rights.
