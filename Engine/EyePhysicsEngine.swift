@@ -24,6 +24,7 @@ import CoreGraphics
     private var boopUntil = Date.distantPast
     private var lastMotion = Date()
     private var lastWidgetReload = Date.distantPast
+    private var nextSharedSync = Date.distantPast
     private var lastBoop = Shared.defaults.string(forKey: "boopID")
     private var timer: Timer?
     private var monitor: Any?
@@ -48,6 +49,12 @@ import CoreGraphics
         let newMood: Mood = now < dizzyUntil ? .dizzy : idle > prefs.idle ? .sleepy : speed > 18 ? .focused : .watching
         if mood != newMood { mood = newMood; Shared.defaults.set(mood.rawValue, forKey: "mood"); if now.timeIntervalSince(lastWidgetReload) > 30 || mood == .sleepy || mood == .dizzy { lastWidgetReload = now; Shared.notify() } }
         if now >= nextBlink { blinkUntil = now.addingTimeInterval(0.14); nextBlink = now.addingTimeInterval(Double.random(in: 3...7)) }
-        blink = now < blinkUntil; booping = now < boopUntil; syncBoop()
+        blink = now < blinkUntil; booping = now < boopUntil
+        // Notifications deliver immediate boops; this is a fallback for missed
+        // notifications and midnight count changes, independent of frame rate.
+        if now >= nextSharedSync {
+            nextSharedSync = now.addingTimeInterval(1)
+            syncBoop()
+        }
     }
 }

@@ -6,7 +6,7 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.yourname.googlynotch</string>
+		<string>$(DEVELOPMENT_TEAM).com.googlynotch.shared</string>
 	</array>
 </dict>
 </plist>
